@@ -1,0 +1,57 @@
+# מורשת נכסים — Generative Engine Optimization Map
+
+> A שירותים משפטיים וחקירות business.
+
+---
+
+## Pages
+
+### דף הבית
+https://-ad057c37.zappy5.app
+מורשת נכסים מתמחה באיתור נכסים ללא דורש בישראל ובאיתור יורשים. קיבלתם מכתב על ירושה? גלו כיצד אנו יכולים לסייע לכם.
+
+### השירותים שלנו
+https://-ad057c37.zappy5.app/services
+גלו את מגוון השירותים המקצועיים שלנו באיתור נכסים ללא דורש בישראל, חקירות משפטיות, ואיתור יורשים. שירות מקצועי ואמין.
+
+### אודות
+https://-ad057c37.zappy5.app/about
+הכירו את מורשת נכסים - חברה מובילה באיתור נכסים ללא דורש בישראל. למדו על הניסיון, המומחיות, והערכים המנחים אותנו.
+
+### צור קשר
+https://-ad057c37.zappy5.app/contact
+צרו קשר עם מורשת נכסים לייעוץ ראשוני ללא התחייבות. קיבלתם מכתב על ירושה? נשמח לענות על כל שאלה ולסייע בתהליך.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-ad057c37.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-ad057c37.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-ad057c37.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About מורשת נכסים
+מורשת נכסים is a business in the שירותים משפטיים וחקירות industry.
+
+## Target Audience
+יורשים שאותרו על ידי החברה והמעוניינים ללמוד על העסק, משפחות שקיבלו פניה לגבי נכסים ללא דורש
+
+## Industry
+שירותים משפטיים וחקירות
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-ad057c37.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-ad057c37.zappy5.app/robots.txt
